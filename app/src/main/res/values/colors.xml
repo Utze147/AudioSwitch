@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="widget_background">#F5F5F5</color>
+    <color name="widget_surface">#E0E0E0</color>
+    <color name="widget_text_primary">#212121</color>
+    <color name="widget_text_secondary">#555555</color>
+    <color name="widget_icon_tint">#212121</color>
+</resources>

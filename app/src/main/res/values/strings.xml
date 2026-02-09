@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AudioSwitch</string>
+    <string name="widget_title">AUDIO CONTROL</string>
+    <string name="status_speaker">Tablet Speaker</string>
+    <string name="status_wireless">Bluetooth Audio</string>
+
+    <string name="default_song_title">Listo para reproducir</string>
+    <string name="default_song_source">Toca para abrir música</string>
+    <string name="default_output_device">Salida: Altavoz</string>
+
+    <string name="desc_album_art">Carátula del álbum</string>
+    <string name="desc_open_app">Abrir aplicación de música</string>
+    <string name="desc_prev">Anterior</string>
+    <string name="desc_play">Reproducir o pausar</string>
+    <string name="desc_next">Siguiente</string>
+    <string name="desc_toggle">Cambiar salida de audio</string>
+    <string name="speaker">Speaker</string>
+    <string name="artista">Artista</string>
+    <string name="silenciar">Silenciar</string>
+</resources>
